@@ -1,0 +1,136 @@
+:root {
+  color-scheme: light;
+  --ink: #172d31;
+  --text: #35484c;
+  --muted: #52686b;
+  --accent: #12645c;
+  --line: #d9e2df;
+  --soft: #f3f7f5;
+  --serif: "Baskervville", Baskerville, Georgia, serif;
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: var(--text); font: 1rem/1.55 var(--sans); }
+h1, h2, h3, p, figure { margin: 0; }
+h1, h2, h3 { color: var(--ink); }
+img { display: block; max-width: 100%; }
+a { color: var(--accent); text-underline-offset: .22em; }
+a:hover { color: #083f3a; text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid #ad691e; outline-offset: 4px; }
+section[id] { scroll-margin-top: 1rem; }
+.shell { width: min(70rem, calc(100% - 5rem)); margin-inline: auto; }
+.skip { position: absolute; left: 1rem; top: -6rem; z-index: 5; padding: .6rem 1rem; background: white; }
+.skip:focus { top: .4rem; }
+
+.mast { border-bottom: 1px solid var(--line); }
+.mast-inner { min-height: 4.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.signature { color: var(--ink); font-weight: 650; text-decoration: none; }
+nav { display: flex; align-items: center; gap: clamp(.85rem, 3vw, 2.3rem); }
+nav a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--text); font-size: .94rem; text-decoration: none; }
+nav a:hover, .site-footer a:hover { text-decoration: underline; }
+
+.intro { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: clamp(2rem, 7vw, 7rem); padding: 3.7rem 0 3.5rem; border-bottom: 1px solid var(--line); }
+.overline { display: flex; align-items: center; gap: .6rem; color: var(--accent); font-size: .8rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.overline::before { content: ""; width: 1.6rem; height: 2px; background: var(--accent); }
+h1 { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1rem; margin: .55rem 0 .4rem; font: 500 clamp(3.3rem, 6.1vw, 5.5rem)/1.08 var(--serif); letter-spacing: -.055em; }
+h1 span { font: 450 clamp(1.15rem, 2vw, 1.65rem)/1.3 "Songti SC", "Noto Serif CJK SC", serif; letter-spacing: .09em; color: var(--muted); }
+.intro-role { color: var(--ink); font-size: clamp(1.1rem, 2vw, 1.32rem); font-weight: 550; }
+.bio { margin-top: .85rem; max-width: 38rem; font-size: 1.06rem; line-height: 1.65; }
+.actions, .links { display: flex; align-items: center; flex-wrap: wrap; }
+.actions { gap: .75rem; margin-top: 1.35rem; }
+.button { display: inline-flex; justify-content: center; align-items: center; min-height: 2.65rem; min-width: 5.55rem; padding: .45rem 1rem; border: 1px solid var(--line); border-radius: .38rem; font-size: .94rem; font-weight: 650; text-decoration: none; }
+.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.primary:hover { background: #0e4c46; color: white; }
+.secondary { color: var(--ink); }
+.secondary:hover { background: var(--soft); }
+.text-link { padding: .45rem .35rem; font-size: .94rem; font-weight: 550; }
+
+.portrait { width: clamp(10rem, 18.4vw, 14rem); margin: .7rem clamp(.5rem, 3.5vw, 3.5rem) 0 0; }
+.photo-frame { position: relative; isolation: isolate; }
+.photo-frame::before { content: ""; position: absolute; z-index: -1; inset: .7rem -.7rem -.7rem .7rem; background: #e4eeea; border: 1px solid #cbdcd5; }
+.photo-frame img { width: 100%; height: auto; aspect-ratio: 1; border: 4px solid #fff; outline: 1px solid #d9e1dd; }
+.portrait figcaption { margin: 1.25rem 0 0; color: var(--muted); font-size: .84rem; }
+
+.columns { display: grid; grid-template-columns: minmax(0, 1.88fr) minmax(17rem, 1fr); gap: clamp(2.4rem, 5.2vw, 5rem); padding: 2.5rem 0 3rem; align-items: start; }
+.section-title { margin-bottom: 1.15rem; font: 500 clamp(2rem, 3.2vw, 2.65rem)/1.08 var(--serif); letter-spacing: -.035em; }
+.job { display: grid; grid-template-columns: 3.35rem minmax(0, 1fr); column-gap: 1rem; padding: 1.45rem 0; border-top: 1px solid var(--line); }
+.emblem { width: 3.35rem; height: 3.35rem; display: grid; place-items: center; background: #fff; border: 1px solid var(--line); border-radius: .7rem; }
+.emblem img { width: 68%; height: 68%; object-fit: contain; }
+.emblem span { color: #ac4c10; font-size: 1.05rem; font-weight: 750; letter-spacing: -.04em; }
+.job-top { display: flex; justify-content: space-between; align-items: baseline; gap: .2rem 1rem; flex-wrap: wrap; }
+.job-body { align-self: center; }
+.job h3, .school h3 { font-size: 1.2rem; font-weight: 680; line-height: 1.3; letter-spacing: -.025em; }
+.date, .team { color: var(--muted); font-size: .875rem; }
+.team { margin-top: .08rem; }
+.role { margin: .55rem 0 .18rem; color: var(--ink); font-weight: 620; }
+.links { gap: .25rem 1rem; margin-top: .55rem; }
+.links a { padding-block: .15rem; font-size: .9rem; font-weight: 600; }
+
+.rail { display: grid; gap: 2rem; }
+.paper { overflow: hidden; border: 1px solid #ceded7; border-radius: .65rem; }
+.paper-body { padding: 1.3rem 1.35rem 1.05rem; background: var(--soft); }
+.paper-meta { color: var(--accent); font-size: .83rem; font-weight: 650; }
+.paper-meta span { padding-inline: .2rem; }
+.paper h3 { margin: .35rem 0 .75rem; }
+.paper-name { display: block; font: 500 2.5rem/1.08 var(--serif); letter-spacing: -.035em; }
+.paper-title { display: block; margin-top: .35rem; font: 620 1.02rem/1.4 var(--sans); }
+.result { margin: 0; padding: 1rem 1.35rem; border-top: 1px solid var(--line); }
+.result a { display: block; }
+.result img { width: 100%; height: auto; }
+.result figcaption { color: var(--muted); margin-top: .6rem; font-size: .85rem; line-height: 1.45; }
+#education { padding: 2rem 0; border-bottom: 1px solid var(--line); }
+.schools { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem 2rem; }
+.school { display: flex; align-items: center; gap: 1rem; }
+.school img { width: 3.25rem; height: 3.25rem; flex: none; object-fit: contain; }
+.school p { margin: .12rem 0; }
+.honors { margin: 0; padding: .85rem 0 .85rem 1.1rem; border-top: 1px solid var(--line); }
+.honors li { padding-left: .1rem; margin-bottom: .4rem; }
+.honors li::marker { color: var(--accent); }
+.site-footer { display: flex; flex-wrap: wrap; gap: .5rem 1.15rem; padding-block: 1.4rem; border-top: 1px solid var(--line); font-size: .875rem; color: var(--muted); }
+.site-footer span { margin-right: auto; }
+.site-footer a { text-decoration: none; }
+
+@media (max-width: 54rem) {
+  .shell { width: calc(100% - 3rem); }
+  .columns { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  .rail { grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; }
+  .intro { gap: 1.5rem; padding-block: 2.65rem; }
+  .portrait { margin-right: .7rem; }
+}
+@media (max-width: 38rem) {
+  .shell { width: calc(100% - 2.25rem); }
+  .mast-inner { min-height: 3.75rem; }
+  .signature { font-size: .94rem; }
+  nav { gap: .85rem; }
+  nav a { font-size: .875rem; }
+  .intro { position: relative; display: block; padding: 2.2rem 0 1.9rem; }
+  .overline { font-size: .72rem; }
+  h1 { display: block; padding-right: 5.35rem; font-size: clamp(2.55rem, 9vw, 3.5rem); margin-bottom: .55rem; }
+  h1 span { display: block; margin-top: .16rem; font-size: 1.08rem; }
+  .portrait { position: absolute; width: 4.4rem; top: 2.6rem; right: .45rem; margin: 0; }
+  .portrait figcaption { display: none; }
+  .photo-frame img { border-width: 2px; }
+  .photo-frame::before { inset: .35rem -.35rem -.35rem .35rem; }
+  .bio { font-size: 1rem; }
+  .columns { padding-block: 1.85rem; }
+  .rail { grid-template-columns: 1fr; }
+  #education { padding: 1.5rem 0; }
+  .schools { grid-template-columns: 1fr; }
+  .section-title { margin-bottom: .9rem; }
+  .job { grid-template-columns: 2.65rem minmax(0, 1fr); gap: .7rem; padding-block: 1.1rem; }
+  .emblem { width: 2.65rem; height: 2.65rem; }
+  .job-top { display: block; }
+  .job-top .date { display: block; margin-top: .15rem; }
+  .team { margin-top: .15rem; }
+}
+@media (max-width: 22rem) {
+  .shell { width: calc(100% - 1.75rem); }
+  nav { gap: .65rem; }
+}
+
+.monogram {display:grid;place-items:center;aspect-ratio:1;background:#163e3a;color:#fff;font:italic clamp(1.45rem,5vw,4.1rem) var(--serif);letter-spacing:-.07em;border:4px solid white}
+.cv {max-width:52rem;padding-block:3rem}
+.cv h2 {margin-top:2rem}
+.cv .job {break-inside:avoid}
+@media print { .mast,.site-footer,.actions,.skip {display:none} .cv {width:100%;padding:0} body {font-size:10pt} .cv h2 {margin-top:1rem} .job {padding:.6rem 0} }
